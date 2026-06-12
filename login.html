@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Paul Johnson's Store</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="login">
+  <header class="hero">
+    <div class="container">
+      <h1>Login to Paul Johnson's Store</h1>
+      <p>Sign in to save your cart and complete checkout.</p>
+      <div class="button-row">
+        <a class="button" href="index.html">Store</a>
+        <a class="button secondary" href="cart.html">Cart</a>
+        <a class="button secondary" href="checkout.html">Checkout</a>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <section class="card login-card">
+      <h2>Login</h2>
+      <p id="loginStatus">Please sign in with your email and password.</p>
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Password" required>
+        </div>
+        <button type="submit" class="button">Sign In</button>
+      </form>
+      <button id="logoutButton" class="button secondary" style="display:none; margin-top: 1rem;">Logout</button>
+      <p id="loginMessage"></p>
+    </section>
+  </main>
+  <footer>
+    <p>Paul Johnson's Store | Simple login demo</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | Paul Johnson's Store</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="checkout">
+  <header class="hero">
+    <div class="container">
+      <h1>Checkout</h1>
+      <p>Complete your order and confirm payment using the simple checkout page.</p>
+      <div class="button-row">
+        <a class="button" href="index.html">Store</a>
+        <a class="button secondary" href="cart.html">Cart</a>
+        <a class="button secondary" href="login.html">Login</a>
+      </div>
+      <p class="small">Cart items: <span class="cart-count">0</span></p>
+    </div>
+  </header>
+  <main class="container">
+    <section class="card checkout-card">
+      <h2>Order Review</h2>
+      <div id="checkoutSummary"></div>
+      <p class="total-price">Total: <span id="checkoutTotal">£0.00</span></p>
+      <button id="purchaseButton" class="button">Complete Purchase</button>
+      <p id="checkoutMessage"></p>
+    </section>
+  </main>
+  <footer>
+    <p>Paul Johnson's Store | Secure checkout demo</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
